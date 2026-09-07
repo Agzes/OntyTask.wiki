@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="https://raw.githubusercontent.com/Agzes/OntyTask/main/assets/readme/OntyTask.png" height="128" alt="OntyTask (open tinytask) - logo & screenshots"/>
+    <img src="https://raw.githubusercontent.com/Agzes/OntyTask/main/assets/readme/OntyTask.png" height="128" alt="OntyTask - logo & screenshots"/>
     <br><br>
     <h1>OntyTask Documentation & Guides</h1>
     <p>All official documentation and guides are maintained directly inside the main GitHub repository for instant updates.</p>
